@@ -1,0 +1,6 @@
+{
+  "name": "fab U Salon",
+  "description": "Ultra-premium luxury women's salon website featuring bespoke haute coiffure, master hair color atelier, interactive styling showcases, and appointment concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

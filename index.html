@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fab U Salon | Luxury Haute Coiffure & Beauty Atelier</title>
+  <meta name="description" content="Welcome to fab U Salon — An ultra-premium women's luxury salon offering bespoke haute coiffure, master balayage, botanical trichology, and couture bridal styling.">
+  <meta property="og:title" content="fab U Salon | Luxury Haute Coiffure & Beauty Atelier">
+  <meta property="og:description" content="Ultra-premium women's luxury hair atelier, master color studio, and private botanical salon experience.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon / Brand Monogram -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2308080a'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='55' fill='%23d4af37'>U</text></svg>">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="fab U Salon Home">
+        <div class="brand-monogram">
+          <span>U</span>
+        </div>
+        <div>
+          <div class="brand-name">fab <span>U</span> Salon</div>
+          <span class="brand-tag">Haute Coiffure Atelier</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#experience" class="nav-link">The Atelier</a></li>
+          <li><a href="#services" class="nav-link">Signature Services</a></li>
+          <li><a href="#color-atelier" class="nav-link">Color Atelier</a></li>
+          <li><a href="#lookbook" class="nav-link">Lookbook</a></li>
+          <li><a href="#tariff" class="nav-link">Tariff Calculator</a></li>
+          <li><a href="#diagnostic" class="nav-link">Style Matcher</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav CTA & Mobile Menu Toggle -->
+      <div class="nav-actions">
+        <a href="#booking" class="btn-primary" data-target-service="General Consultation">Reserve Session</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div>
+      <div class="brand-logo" style="margin-bottom: 36px;">
+        <div class="brand-monogram"><span>U</span></div>
+        <div class="brand-name">fab <span>U</span> Salon</div>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="#experience" class="mobile-nav-link">The Atelier</a></li>
+        <li><a href="#services" class="mobile-nav-link">Signature Services</a></li>
+        <li><a href="#color-atelier" class="mobile-nav-link">Color Atelier</a></li>
+        <li><a href="#lookbook" class="mobile-nav-link">Lookbook</a></li>
+        <li><a href="#tariff" class="mobile-nav-link">Tariff Calculator</a></li>
+        <li><a href="#diagnostic" class="mobile-nav-link">Style Matcher</a></li>
+        <li><a href="#testimonials" class="mobile-nav-link">Client Stories</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+        <li><a href="#booking" class="mobile-nav-link">Reserve Consultation</a></li>
+      </ul>
+    </div>
+    <div>
+      <a href="#booking" class="btn-primary" style="width: 100%; text-align: center;">Book Private Appointment</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==========================================================================
+         HERO BANNER SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-wrapper">
+        <div class="hero-bg-image" id="hero-image"></div>
+      </div>
+      <div class="hero-overlay-dark"></div>
+      <div class="hero-overlay-gold"></div>
+
+      <div class="container hero-content reveal">
+        <!-- Live Status Pill -->
+        <div class="hero-status-pill">
+          <span class="status-dot"></span>
+          <span class="hero-status-text">Private Haute Suites Available</span>
+        </div>
+
+        <h1 class="hero-title">
+          Where Haute Coiffure Meets <em>Supreme Luxury</em>
+        </h1>
+
+        <p class="hero-description">
+          An uncompromising sanctuary dedicated to bespoke hair architecture, master color alchemy, and restorative botanical trichology. Crafted exclusively for the modern connoisseur.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#services" class="btn-primary">Explore Treatments</a>
+          <a href="#booking" class="btn-secondary" data-target-service="Consultation">Request Consultation</a>
+        </div>
+
+        <!-- Luxury Stat Highlights -->
+        <div class="hero-badges-grid">
+          <div class="hero-badge-item">
+            <span class="hero-badge-value">100% Bespoke</span>
+            <span class="hero-badge-label">Tailored Facial Geometry</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-value">Master Colorists</span>
+            <span class="hero-badge-label">European Certified Artistry</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-value">Organic Botanical</span>
+            <span class="hero-badge-label">Low-Tox & Cruelty Free</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator">
+        <span>Scroll to Immerse</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         THE EXPERIENCE / ATELIER PHILOSOPHY
+         ========================================================================== -->
+    <section class="section-spacing experience-section" id="experience">
+      <div class="container">
+        <div class="experience-grid">
+          <!-- Left: Editorial Media Stack -->
+          <div class="experience-media-stack reveal">
+            <img 
+              src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1000&auto=format&fit=crop" 
+              alt="fab U Salon Haute Styling Station" 
+              class="experience-main-image"
+              loading="lazy"
+            >
+            <div class="experience-accent-card">
+              <p class="accent-card-quote">"True luxury is when every strand is sculpted to celebrate your unique grace."</p>
+              <span class="accent-card-author">Artistic Director, fab U</span>
+            </div>
+          </div>
+
+          <!-- Right: Narrative & Pillars -->
+          <div class="experience-text-content reveal">
+            <span class="section-label">The Atelier Philosophy</span>
+            <h2 class="section-title">An Intimate Sanctuary for Unrivaled Elegance</h2>
+            <p class="section-subtitle">
+              At <strong>fab U Salon</strong>, we redefine the salon visit into a serene sensory escape. Every appointment begins with an in-depth optical consultation analyzing skin undertones, natural hair texture, and daily lifestyle rhythm.
+            </p>
+
+            <div class="experience-pillars-list">
+              <div class="pillar-item">
+                <span class="pillar-number">01</span>
+                <div class="pillar-content">
+                  <h4>Harmonic Color Formulations</h4>
+                  <p>Custom micro-pigment infusions calibrated under color-true CRI 98 laboratory lighting for luminous dimension that grows out effortlessly.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <span class="pillar-number">02</span>
+                <div class="pillar-content">
+                  <h4>Botanical Trichology & Scalp Rituals</h4>
+                  <p>Pre-service scalp dermascopy, organic cold-pressed botanicals, and ultrasonic vapor infusions that revitalize the hair follicle from within.</p>
+                </div>
+              </div>
+
+              <div class="pillar-item">
+                <span class="pillar-number">03</span>
+                <div class="pillar-content">
+                  <h4>Private Suites & Supreme Discretion</h4>
+                  <p>Individual styling alcoves designed for absolute tranquility, paired with artisan herbal teas, sparkling infusions, and noise-cancelling serenity.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SIGNATURE SERVICES
+         ========================================================================== -->
+    <section class="section-spacing services-section" id="services">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Menu of Excellence</span>
+          <h2 class="section-title">Signature Haute Services</h2>
+          <p class="section-subtitle mx-auto">
+            From precision architectural dry cuts to dimensional balayage and royal hair spa rituals, each service is an art form executed with masterful precision.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="category-tabs-wrapper reveal">
+          <button class="tab-btn active" data-filter="all">All Services</button>
+          <button class="tab-btn" data-filter="styling">Couture Styling & Cuts</button>
+          <button class="tab-btn" data-filter="color">Master Color & Balayage</button>
+          <button class="tab-btn" data-filter="spa">Trichology & Spa</button>
+          <button class="tab-btn" data-filter="bridal">Bridal & Gala</button>
+        </div>
+
+        <!-- Services Cards Grid -->
+        <div class="services-cards-grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal" data-category="styling">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop" alt="The Sculpted Couture Haircut" loading="lazy">
+              <span class="service-tier-tag">Signature Cut</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">The Sculpted Couture Cut</h3>
+                <span class="service-price">$165</span>
+              </div>
+              <p class="service-desc">Dry & wet precision geometry tailored to facial symmetry, followed by a botanical gloss wash and bespoke runway blowout.</p>
+              <ul class="service-features-list">
+                <li>Facial architecture analysis</li>
+                <li>Customized thermal texture styling</li>
+                <li>Scalp tension release massage</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 75 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="The Sculpted Couture Cut">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card reveal" data-category="color">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop" alt="French Velvet Balayage & Gloss" loading="lazy">
+              <span class="service-tier-tag">Master Color</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">French Velvet Balayage</h3>
+                <span class="service-price">$340</span>
+              </div>
+              <p class="service-desc">Freehand artisanal hand-painting with multi-tonal champagne ribbons, bonded gloss toner, and silk glaze finish.</p>
+              <ul class="service-features-list">
+                <li>Olaplex / K18 molecular bonding</li>
+                <li>Custom tone gloss neutralization</li>
+                <li>Seamless 4-month grow-out blend</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 180 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="French Velvet Balayage">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card reveal" data-category="color">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=800&auto=format&fit=crop" alt="Nordic Platinum Lightening" loading="lazy">
+              <span class="service-tier-tag">High-Lift Blonde</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">Nordic Ice Blonde Glaze</h3>
+                <span class="service-price">$390</span>
+              </div>
+              <p class="service-desc">Supreme full-foil saturation designed for crystal pearl, vanilla ice, and silver ash tones without compromising cuticle integrity.</p>
+              <ul class="service-features-list">
+                <li>Low-heat ammonia-free decolorizer</li>
+                <li>Dual-stage acid glossing wash</li>
+                <li>Home maintenance toner roadmap</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 210 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="Nordic Ice Blonde Glaze">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="service-card reveal" data-category="spa">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=800&auto=format&fit=crop" alt="Caviar Scalp Spa & Strand Repair" loading="lazy">
+              <span class="service-tier-tag">Trichology Spa</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">Caviar & Stem Cell Spa</h3>
+                <span class="service-price">$220</span>
+              </div>
+              <p class="service-desc">An indulgent multi-phase Japanese scalp waterfall therapy infused with micronized caviar pearls and ultrasonic cold-mist deep repair.</p>
+              <ul class="service-features-list">
+                <li>Dermascopy scalp diagnostics</li>
+                <li>Warm jade comb lymphatic detox</li>
+                <li>High-frequency micro-circulation</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 90 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="Caviar & Stem Cell Spa">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="service-card reveal" data-category="styling">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=800&auto=format&fit=crop" alt="Liquid Silk Keratin Infusion" loading="lazy">
+              <span class="service-tier-tag">Smoothing Treatment</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">Liquid Silk Keratin Shield</h3>
+                <span class="service-price">$310</span>
+              </div>
+              <p class="service-desc">Formaldehyde-free organic amino acid matrix that eliminates 99% of humidity frizz while preserving natural bounce and softness.</p>
+              <ul class="service-features-list">
+                <li>100% Formaldehyde & toxin free</li>
+                <li>Lasts 4 to 6 months of shine</li>
+                <li>Thermal sealing with argan vapor</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 150 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="Liquid Silk Keratin Shield">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="service-card reveal" data-category="bridal">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=800&auto=format&fit=crop" alt="Bridal Haute Coiffure Suite" loading="lazy">
+              <span class="service-tier-tag">Bridal & Gala</span>
+            </div>
+            <div class="service-body">
+              <div class="service-header-row">
+                <h3 class="service-title">The Bridal Haute Suite</h3>
+                <span class="service-price">$480</span>
+              </div>
+              <p class="service-desc">Complete private bridal suite styling: veil architecture, bespoke architectural updo or Hollywood waves, and champagne concierge.</p>
+              <ul class="service-features-list">
+                <li>Full pre-event trial session</li>
+                <li>Veil, crown & accessory anchoring</li>
+                <li>Touch-up luxury emergency kit</li>
+              </ul>
+              <div class="service-card-footer">
+                <span class="service-duration">⏱ 240 Minutes</span>
+                <a href="#booking" class="btn-book-service" data-target-service="The Bridal Haute Suite">Reserve Look <span>→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         HAIR COLOR ATELIER & INTERACTIVE BEFORE/AFTER SLIDER
+         ========================================================================== -->
+    <section class="section-spacing color-atelier-section" id="color-atelier">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Master Color Chemistry</span>
+          <h2 class="section-title">The Hair Color Atelier</h2>
+          <p class="section-subtitle mx-auto">
+            Experience our signature multi-dimensional color transformations. Slide to reveal how bespoke tone formulation revitalizes flat, brassy hair into velvety, radiant brilliance.
+          </p>
+        </div>
+
+        <div class="color-atelier-grid">
+          <!-- Left: Before / After Comparison Slider -->
+          <div class="reveal">
+            <div class="before-after-container" id="before-after-slider">
+              <!-- Before Image -->
+              <div class="ba-image-layer ba-image-before"></div>
+              <span class="ba-badge ba-badge-before">Before: Brassy & Dull</span>
+
+              <!-- After Image (Clipped) -->
+              <div class="ba-image-layer ba-image-after">
+                <div class="ba-inner-image"></div>
+              </div>
+              <span class="ba-badge ba-badge-after">After: Champagne Balayage</span>
+
+              <!-- Draggable Divider Handle -->
+              <div class="ba-slider-handle">
+                <div class="ba-slider-circle">⟷</div>
+              </div>
+            </div>
+            <p class="text-center" style="font-size: 0.75rem; color: var(--gold-400); margin-top: 12px; letter-spacing: 0.15em; text-transform: uppercase;">
+              Drag slider left or right to inspect the transition
+            </p>
+          </div>
+
+          <!-- Right: Color Palette & Formulation Highlights -->
+          <div class="color-palette-showcase reveal">
+            <h3 style="font-family: var(--font-editorial); font-size: 2.2rem; color: var(--text-pure);">
+              Curated Luxury Pigment Tones
+            </h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+              Every formula at <strong>fab U Salon</strong> is customized with botanical oils, hydrolysed keratin, and acid-balanced glosses to seal the cuticles and guarantee maximum mirror-reflection.
+            </p>
+
+            <div class="palette-swatches-grid">
+              <div class="swatch-card">
+                <div class="swatch-preview swatch-1"></div>
+                <div class="swatch-info">
+                  <h5>Sunlit Champagne</h5>
+                  <span>Cool Vanilla Gold & Beige</span>
+                </div>
+              </div>
+
+              <div class="swatch-card">
+                <div class="swatch-preview swatch-2"></div>
+                <div class="swatch-info">
+                  <h5>Smokey Truffle</h5>
+                  <span>Mocha Balayage & Ash</span>
+                </div>
+              </div>
+
+              <div class="swatch-card">
+                <div class="swatch-preview swatch-3"></div>
+                <div class="swatch-info">
+                  <h5>Nordic Silver Ice</h5>
+                  <span>Ultra-clean Pearl Blonde</span>
+                </div>
+              </div>
+
+              <div class="swatch-card">
+                <div class="swatch-preview swatch-4"></div>
+                <div class="swatch-info">
+                  <h5>Midnight Espresso</h5>
+                  <span>High-Gloss Velvet Brunette</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <a href="#booking" class="btn-primary" data-target-service="Custom Master Balayage Consultation">Book Color Consultation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         HAIRSTYLE LOOKBOOK & GALLERY
+         ========================================================================== -->
+    <section class="section-spacing lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Haute Coiffure Gallery</span>
+          <h2 class="section-title">The Editorial Lookbook</h2>
+          <p class="section-subtitle mx-auto">
+            Explore recent creations crafted by our master artists. Click any creation to view tailored specifications and reserve the look directly.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <!-- Look 1 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Editorial Wave"
+               data-title="Golden Hollywood Cascades"
+               data-desc="Soft dimensional brushed-out Hollywood waves with illuminated baby-lights around the perimeter."
+               data-time="2.5 Hours">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=600&auto=format&fit=crop" alt="Golden Hollywood Cascades" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Editorial Wave</span>
+              <h4 class="gallery-title">Golden Hollywood Cascades</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+
+          <!-- Look 2 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Precision Bob"
+               data-title="Parisian French Bob & Bangs"
+               data-desc="Razor-textured chin-length French bob with airy wispy fringe and botanical high-gloss shine."
+               data-time="1.5 Hours">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?q=80&w=600&auto=format&fit=crop" alt="Parisian French Bob & Bangs" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Precision Bob</span>
+              <h4 class="gallery-title">Parisian French Bob</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+
+          <!-- Look 3 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Balayage Melt"
+               data-title="Smokey Amber Shadow Root"
+               data-desc="Seamless dark mocha root melting into warm amber honey ribbons with feathered face-framing layers."
+               data-time="3.0 Hours">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop" alt="Smokey Amber Shadow Root" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Balayage Melt</span>
+              <h4 class="gallery-title">Smokey Amber Shadow Root</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+
+          <!-- Look 4 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Brunette Gloss"
+               data-title="Glossy Rich Espresso Glass"
+               data-desc="Ultra-reflective dark chocolate glossing with internal micro-layers for weightless movement."
+               data-time="2.0 Hours">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=600&auto=format&fit=crop" alt="Glossy Rich Espresso Glass" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Brunette Gloss</span>
+              <h4 class="gallery-title">Rich Espresso Glass</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+
+          <!-- Look 5 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Haute Updo"
+               data-title="Sculpted Roman Chignon"
+               data-desc="Intricate textured bridal chignon woven with delicate tendrils and secured with couture anchoring."
+               data-time="2.0 Hours">
+            <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?q=80&w=600&auto=format&fit=crop" alt="Sculpted Roman Chignon" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Haute Updo</span>
+              <h4 class="gallery-title">Sculpted Roman Chignon</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+
+          <!-- Look 6 -->
+          <div class="gallery-item reveal" 
+               data-img="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1000&auto=format&fit=crop"
+               data-tag="Runway Shag"
+               data-title="70s Modern Curtain Layering"
+               data-desc="Effortless curtain bangs with butterfly volume layers, sculpted with razors for natural air-dried wave."
+               data-time="1.75 Hours">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop" alt="70s Modern Curtain Layering" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Runway Shag</span>
+              <h4 class="gallery-title">Modern Curtain Layering</h4>
+              <div class="gallery-meta"><span>✦ Click to Inspect Look</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal for Lookbook -->
+    <div class="lightbox-modal" id="lightbox-modal">
+      <div class="lightbox-card">
+        <button class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close modal">✕</button>
+        <div class="lightbox-img-wrapper">
+          <img id="lightbox-img" src="" alt="Lookbook Enlarged View">
+        </div>
+        <div class="lightbox-details">
+          <div>
+            <span class="section-label" id="lightbox-tag">Editorial Wave</span>
+            <h3 class="section-title" id="lightbox-title" style="font-size: 2.2rem; margin-top: 8px;">Golden Hollywood Cascades</h3>
+            <p id="lightbox-desc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px;">
+              Look description details.
+            </p>
+            <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); padding: 14px 18px; border-radius: var(--radius-sm); margin-bottom: 24px;">
+              <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold-400);">Atelier Session Duration</div>
+              <div id="lightbox-time" style="font-family: var(--font-heading); font-size: 1.1rem; color: var(--text-pure);">2.5 Hours</div>
+            </div>
+          </div>
+          <div>
+            <a href="#booking" class="btn-primary" id="lightbox-book-btn" style="width: 100%; text-align: center;">Request This Look</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         INTERACTIVE PRICE CALCULATOR & LUXURY TARIFF
+         ========================================================================== -->
+    <section class="section-spacing tariff-section" id="tariff">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Transparent Luxury</span>
+          <h2 class="section-title">Interactive Tariff & Service Builder</h2>
+          <p class="section-subtitle mx-auto">
+            Design your tailored session. Select your core service and complement it with our restorative infusions to calculate your estimated investment and appointment duration.
+          </p>
+        </div>
+
+        <div class="tariff-calculator-box reveal">
+          <!-- Left: Selection Controls -->
+          <div>
+            <h4 class="calc-section-title">
+              <span>Step 1:</span> Choose Primary Service
+            </h4>
+            <div class="calc-options-group">
+              <label class="calc-radio-label selected">
+                <div class="calc-item-left">
+                  <input type="radio" name="calc-base" value="cut" data-name="Sculpted Couture Cut & Blowout" data-price="165" data-duration="75" checked>
+                  <span class="calc-item-name">Sculpted Couture Cut & Blowout</span>
+                </div>
+                <span class="calc-item-price">$165</span>
+              </label>
+
+              <label class="calc-radio-label">
+                <div class="calc-item-left">
+                  <input type="radio" name="calc-base" value="balayage" data-name="French Velvet Balayage & Glaze" data-price="340" data-duration="180">
+                  <span class="calc-item-name">French Velvet Balayage & Glaze</span>
+                </div>
+                <span class="calc-item-price">$340</span>
+              </label>
+
+              <label class="calc-radio-label">
+                <div class="calc-item-left">
+                  <input type="radio" name="calc-base" value="platinum" data-name="Nordic Platinum Lightening" data-price="390" data-duration="210">
+                  <span class="calc-item-name">Nordic Platinum Lightening</span>
+                </div>
+                <span class="calc-item-price">$390</span>
+              </label>
+
+              <label class="calc-radio-label">
+                <div class="calc-item-left">
+                  <input type="radio" name="calc-base" value="keratin" data-name="Liquid Silk Keratin Shield" data-price="310" data-duration="150">
+                  <span class="calc-item-name">Liquid Silk Keratin Shield</span>
+                </div>
+                <span class="calc-item-price">$310</span>
+              </label>
+            </div>
+
+            <h4 class="calc-section-title">
+              <span>Step 2:</span> Enhancements & Spa Rituals
+            </h4>
+            <div class="calc-options-group">
+              <label class="calc-check-label">
+                <div class="calc-item-left">
+                  <input type="checkbox" name="calc-addon" value="caviar" data-name="Kérastase Caviar Pearl Cure" data-price="85" data-duration="30">
+                  <span class="calc-item-name">Kérastase Caviar Pearl Cure</span>
+                </div>
+                <span class="calc-item-price">+$85</span>
+              </label>
+
+              <label class="calc-check-label">
+                <div class="calc-item-left">
+                  <input type="checkbox" name="calc-addon" value="gloss" data-name="Acidic Glass Tone Refresh" data-price="70" data-duration="20">
+                  <span class="calc-item-name">Acidic Glass Tone Refresh</span>
+                </div>
+                <span class="calc-item-price">+$70</span>
+              </label>
+
+              <label class="calc-check-label">
+                <div class="calc-item-left">
+                  <input type="checkbox" name="calc-addon" value="scalp" data-name="Japanese Waterfall Scalp Spa" data-price="95" data-duration="40">
+                  <span class="calc-item-name">Japanese Waterfall Scalp Spa</span>
+                </div>
+                <span class="calc-item-price">+$95</span>
+              </label>
+
+              <label class="calc-check-label">
+                <div class="calc-item-left">
+                  <input type="checkbox" name="calc-addon" value="olaplex" data-name="Olaplex / K18 Bond Rescue" data-price="60" data-duration="15">
+                  <span class="calc-item-name">Olaplex / K18 Molecular Bond Rescue</span>
+                </div>
+                <span class="calc-item-price">+$60</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Dynamic Estimate Summary -->
+          <div class="calc-summary-panel">
+            <div>
+              <div class="calc-summary-header">
+                <span style="font-family: var(--font-heading); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-400);">Atelier Investment Summary</span>
+                <h4 style="font-family: var(--font-editorial); font-size: 1.75rem; color: var(--text-pure); margin-top: 4px;">Your Bespoke Package</h4>
+              </div>
+
+              <ul class="calc-breakdown-list" id="calc-breakdown">
+                <!-- Dynamically populated -->
+              </ul>
+            </div>
+
+            <div>
+              <div class="calc-total-box">
+                <div class="calc-total-row">
+                  <span class="calc-total-label">Estimated Total</span>
+                  <span class="calc-total-val" id="calc-total-price">$165</span>
+                </div>
+                <div class="calc-est-duration" id="calc-total-duration">⏱ Estimated: 1 hr 15 min</div>
+              </div>
+
+              <a href="#booking" class="btn-primary" id="calc-book-cta" data-target-service="Custom Tariff Package" style="width: 100%; text-align: center;">Book Custom Package</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         VIP HAIR DIAGNOSTIC & STYLE MATCHER
+         ========================================================================== -->
+    <section class="section-spacing matcher-section" id="diagnostic">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Smart Hair Diagnostic</span>
+          <h2 class="section-title">The VIP Style Matcher</h2>
+          <p class="section-subtitle mx-auto">
+            Not sure which transformation suits your hair density and lifestyle? Complete our 3-second diagnostic for an immediate artistic recommendation.
+          </p>
+        </div>
+
+        <div class="matcher-container reveal">
+          <!-- Step Navigation Indicators -->
+          <div class="matcher-steps-nav">
+            <div class="step-indicator active" data-step-indicator="1">
+              <span class="step-num">1</span>
+              <span>Length</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step-indicator" data-step-indicator="2">
+              <span class="step-num">2</span>
+              <span>Texture</span>
+            </div>
+            <div class="step-divider"></div>
+            <div class="step-indicator" data-step-indicator="3">
+              <span class="step-num">3</span>
+              <span>Primary Goal</span>
+            </div>
+          </div>
+
+          <!-- Step 1: Hair Length -->
+          <div class="matcher-step-content active" data-step-content="1">
+            <h4 class="text-center" style="font-family: var(--font-editorial); font-size: 1.8rem; color: var(--text-pure);">What is your current hair length?</h4>
+            <div class="matcher-cards-options">
+              <div class="matcher-choice-card" data-step="1" data-value="short">
+                <div class="matcher-choice-icon">✂</div>
+                <h5 class="matcher-choice-title">Pixie to Bob</h5>
+                <p class="matcher-choice-desc">Above or at the jawline</p>
+              </div>
+              <div class="matcher-choice-card" data-step="1" data-value="medium">
+                <div class="matcher-choice-icon">✦</div>
+                <h5 class="matcher-choice-title">Shoulder Length</h5>
+                <p class="matcher-choice-desc">Collarbone to upper chest</p>
+              </div>
+              <div class="matcher-choice-card" data-step="1" data-value="long">
+                <div class="matcher-choice-icon">✨</div>
+                <h5 class="matcher-choice-title">Long & Cascading</h5>
+                <p class="matcher-choice-desc">Mid-back or longer</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Natural Texture -->
+          <div class="matcher-step-content" data-step-content="2">
+            <h4 class="text-center" style="font-family: var(--font-editorial); font-size: 1.8rem; color: var(--text-pure);">What is your natural hair texture?</h4>
+            <div class="matcher-cards-options">
+              <div class="matcher-choice-card" data-step="2" data-value="fine">
+                <div class="matcher-choice-icon">〰</div>
+                <h5 class="matcher-choice-title">Fine & Straight</h5>
+                <p class="matcher-choice-desc">Needs volume and structure</p>
+              </div>
+              <div class="matcher-choice-card" data-step="2" data-value="wavy">
+                <div class="matcher-choice-icon">〜</div>
+                <h5 class="matcher-choice-title">Wavy & Medium</h5>
+                <p class="matcher-choice-desc">Natural soft wave with body</p>
+              </div>
+              <div class="matcher-choice-card" data-step="2" data-value="curly">
+                <div class="matcher-choice-icon">➰</div>
+                <h5 class="matcher-choice-title">Curly / Coarse</h5>
+                <p class="matcher-choice-desc">Prone to frizz, requires moisture</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Desired Goal -->
+          <div class="matcher-step-content" data-step-content="3">
+            <h4 class="text-center" style="font-family: var(--font-editorial); font-size: 1.8rem; color: var(--text-pure);">What is your primary hair transformation goal?</h4>
+            <div class="matcher-cards-options">
+              <div class="matcher-choice-card" data-step="3" data-value="color">
+                <div class="matcher-choice-icon">🎨</div>
+                <h5 class="matcher-choice-title">French Balayage & Radiance</h5>
+                <p class="matcher-choice-desc">Multi-tonal sunlit illumination</p>
+              </div>
+              <div class="matcher-choice-card" data-step="3" data-value="anti-frizz">
+                <div class="matcher-choice-icon">💧</div>
+                <h5 class="matcher-choice-title">Glass Smoothness & Anti-Frizz</h5>
+                <p class="matcher-choice-desc">Silky mirror shine and humidity defense</p>
+              </div>
+              <div class="matcher-choice-card" data-step="3" data-value="volume">
+                <div class="matcher-choice-icon">⚜</div>
+                <h5 class="matcher-choice-title">Architectural Cut & Scalp Detox</h5>
+                <p class="matcher-choice-desc">Lightweight bounce and root rejuvenation</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4: Result Card -->
+          <div class="matcher-step-content" data-step-content="4">
+            <div class="matcher-result-card">
+              <div>
+                <span class="section-label">Your Perfect Match</span>
+                <h3 id="match-res-title" style="font-family: var(--font-editorial); font-size: 2.2rem; color: var(--text-pure); margin-bottom: 12px;">
+                  Bespoke Haute French Balayage & Gloss
+                </h3>
+                <p id="match-res-desc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; margin-bottom: 20px;">
+                  Formulated with low-tox botanical lighteners, tailored tone contouring, and cold-pressed organic elixir sealing for dimensional radiance.
+                </p>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                  <div>
+                    <span style="font-size: 0.7rem; color: var(--gold-400); text-transform: uppercase; letter-spacing: 0.15em;">Recommended Artist Tier</span>
+                    <div id="match-res-stylist" style="font-family: var(--font-heading); color: var(--text-pure); font-size: 0.95rem;">Senior Master Colorist</div>
+                  </div>
+                  <div>
+                    <span style="font-size: 0.7rem; color: var(--gold-400); text-transform: uppercase; letter-spacing: 0.15em;">Session Duration</span>
+                    <div id="match-res-duration" style="font-family: var(--font-heading); color: var(--text-pure); font-size: 0.95rem;">2.5 - 3 Hours</div>
+                  </div>
+                </div>
+              </div>
+
+              <div style="text-align: center;">
+                <a href="#booking" class="btn-primary" id="match-book-cta" data-target-service="Bespoke Haute French Balayage & Gloss" style="width: 100%; margin-bottom: 12px;">Reserve This Match</a>
+                <button id="matcher-reset-btn" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--text-muted); text-decoration: underline;">Retake Diagnostic</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CLIENT STORIES & TESTIMONIALS
+         ========================================================================== -->
+    <section class="section-spacing testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Verified Guest Experiences</span>
+          <h2 class="section-title">Client Stories</h2>
+          <p class="section-subtitle mx-auto">
+            Discover why our discerning clientele trusts <strong>fab U Salon</strong> for their most defining hair transformations.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Story 1 -->
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote class="testimonial-quote">
+                "The balayage here is on an entirely different level compared to any other high-end salon. The transition is so delicate that after 4 months it still looks flawlessly sun-kissed."
+              </blockquote>
+            </div>
+            <div class="testimonial-author-row">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop" alt="Elena V." class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Elena Rostova</div>
+                <div class="author-service">French Velvet Balayage</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote class="testimonial-quote">
+                "The private suite atmosphere and the Japanese caviar scalp ritual were pure bliss. I walked in with dry, exhausted hair and walked out with runway mirror shine."
+              </blockquote>
+            </div>
+            <div class="testimonial-author-row">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=150&auto=format&fit=crop" alt="Claire S." class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Claire Montgomery</div>
+                <div class="author-service">Caviar Scalp & Silk Blowout</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <blockquote class="testimonial-quote">
+                "For my wedding day, fab U Salon curated the most exquisite Roman chignon. It stayed completely immaculate through twelve hours of celebrations."
+              </blockquote>
+            </div>
+            <div class="testimonial-author-row">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop" alt="Aurelia D." class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Aurelia Dupont</div>
+                <div class="author-service">Bridal Haute Suite</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ & SALON PROTOCOL ACCORDION
+         ========================================================================== -->
+    <section class="section-spacing faq-section" id="faq">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Curated Information</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle mx-auto">
+            Everything you need to know regarding appointment protocols, consultation procedures, and atelier amenities.
+          </p>
+        </div>
+
+        <div class="faq-container reveal">
+          <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false">
+              <span>What is included in the initial optical hair consultation?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Every appointment includes a comprehensive 15-minute consultation with our master stylist. We analyze your skin undertones under calibrated CRI-98 daylight illumination, evaluate scalp health, discuss your styling routine, and formulate a custom treatment plan before commencing.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false">
+              <span>Which haircare formulations and color lines do you utilize?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              We exclusively partner with prestigious European luxury brands, employing low-ammonia and ammonia-free acid-gloss formulas enriched with botanical extracts, K18 molecular repair, Olaplex bond sealants, and certified organic plant elixirs.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false">
+              <span>How far in advance should I reserve my atelier session?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              To guarantee your preferred stylist tier and private suite availability, we recommend reserving 1 to 2 weeks in advance for signature color transformations and 4 to 8 weeks in advance for bridal haute suites.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question-btn" aria-expanded="false">
+              <span>What is your cancellation and rescheduling policy?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              We respectfully request a minimum of 48 hours notice for any cancellations or adjustments to your reservation to allow us to accommodate guests on our priority waiting list.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         APPOINTMENT & CONSULTATION RESERVATION
+         ========================================================================== -->
+    <section class="section-spacing booking-section" id="booking">
+      <div class="container">
+        <div class="text-center reveal">
+          <span class="section-label">Reserve Your Transformation</span>
+          <h2 class="section-title">Private Atelier Concierge</h2>
+          <p class="section-subtitle mx-auto">
+            Submit your reservation request for a private suite session at <strong>fab U Salon</strong>. Our concierge team will review your requirements and confirm availability.
+          </p>
+        </div>
+
+        <div class="booking-card-wrapper reveal">
+          <form id="salon-booking-form">
+            <div class="booking-form-grid">
+              <!-- Full Name -->
+              <div>
+                <label for="client-name" class="form-label">Full Name *</label>
+                <input type="text" id="client-name" class="form-input" placeholder="e.g. Lady Vivienne Claire" required>
+              </div>
+
+              <!-- Contact Method / Note -->
+              <div>
+                <label for="preferred-contact" class="form-label">Preferred Contact Email / ID *</label>
+                <input type="text" id="preferred-contact" class="form-input" placeholder="Your contact details for confirmation" required>
+              </div>
+
+              <!-- Desired Service Selection -->
+              <div>
+                <label for="service-select" class="form-label">Desired Service *</label>
+                <select id="service-select" class="form-select" required>
+                  <option value="General Consultation">Initial Master Consultation</option>
+                  <option value="The Sculpted Couture Cut">The Sculpted Couture Cut ($165)</option>
+                  <option value="French Velvet Balayage">French Velvet Balayage ($340)</option>
+                  <option value="Nordic Ice Blonde Glaze">Nordic Ice Blonde Glaze ($390)</option>
+                  <option value="Caviar & Stem Cell Spa">Caviar & Stem Cell Spa ($220)</option>
+                  <option value="Liquid Silk Keratin Shield">Liquid Silk Keratin Shield ($310)</option>
+                  <option value="The Bridal Haute Suite">The Bridal Haute Suite ($480)</option>
+                  <option value="Custom Tariff Package">Customized Multi-Treatment Package</option>
+                </select>
+              </div>
+
+              <!-- Stylist Preference -->
+              <div>
+                <label for="stylist-tier" class="form-label">Artist Tier Preference</label>
+                <select id="stylist-tier" class="form-select">
+                  <option value="Artistic Director">Artistic Creative Director</option>
+                  <option value="Senior Master Colorist">Senior Master Colorist</option>
+                  <option value="Haute Stylist">Haute Stylist</option>
+                  <option value="First Available Specialist">First Available Specialist</option>
+                </select>
+              </div>
+
+              <!-- Preferred Date -->
+              <div>
+                <label for="appointment-date" class="form-label">Preferred Date *</label>
+                <input type="date" id="appointment-date" class="form-input" required>
+              </div>
+
+              <!-- Preferred Time Slot -->
+              <div>
+                <label for="appointment-time" class="form-label">Preferred Time Slot *</label>
+                <select id="appointment-time" class="form-select" required>
+                  <option value="Morning">Morning (09:00 - 12:00)</option>
+                  <option value="Afternoon">Afternoon (12:00 - 16:00)</option>
+                  <option value="Evening">Evening (16:00 - 20:00)</option>
+                </select>
+              </div>
+
+              <!-- Special Wishes / Hair History -->
+              <div class="form-group-full">
+                <label for="client-notes" class="form-label">Hair History & Special Requests</label>
+                <textarea id="client-notes" class="form-textarea" rows="4" placeholder="Tell us about previous treatments (box dye, bleach, smoothing), hair texture goals, or beverage preferences..."></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="form-group-full" style="text-align: center; margin-top: 12px;">
+                <button type="submit" class="btn-primary" style="min-width: 280px;">Request Atelier Reservation</button>
+                <p style="font-size: 0.75rem; color: var(--text-dim); margin-top: 14px;">
+                  ✦ You will receive a personalized reservation summary and session confirmation.
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div>
+          <div class="brand-logo">
+            <div class="brand-monogram"><span>U</span></div>
+            <div class="brand-name">fab <span>U</span> Salon</div>
+          </div>
+          <p class="footer-brand-bio">
+            An international benchmark in luxury women's hairstyling, couture color formulation, and bespoke botanical trichology rituals.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#experience" class="footer-link">The Atelier</a></li>
+            <li><a href="#services" class="footer-link">Signature Services</a></li>
+            <li><a href="#color-atelier" class="footer-link">Color Atelier</a></li>
+            <li><a href="#lookbook" class="footer-link">Hairstyle Lookbook</a></li>
+            <li><a href="#tariff" class="footer-link">Tariff Calculator</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h4 class="footer-title">Atelier Menu</h4>
+          <ul class="footer-links-list">
+            <li><a href="#services" class="footer-link">Sculpted Cuts</a></li>
+            <li><a href="#services" class="footer-link">French Balayage</a></li>
+            <li><a href="#services" class="footer-link">Caviar Scalp Spa</a></li>
+            <li><a href="#services" class="footer-link">Liquid Silk Keratin</a></li>
+            <li><a href="#services" class="footer-link">Bridal Suites</a></li>
+          </ul>
+        </div>
+
+        <!-- Atelier Hours -->
+        <div>
+          <h4 class="footer-title">Atelier Hours</h4>
+          <ul class="footer-hours-list">
+            <li>
+              <span>Monday – Friday:</span>
+              <span class="text-gold">09:00 – 20:00</span>
+            </li>
+            <li>
+              <span>Saturday:</span>
+              <span class="text-gold">09:00 – 19:00</span>
+            </li>
+            <li>
+              <span>Sunday:</span>
+              <span class="text-gold">10:00 – 18:00</span>
+            </li>
+            <li>
+              <span style="font-size: 0.75rem; color: var(--text-dim); margin-top: 6px;">Private Suite Sessions By Appointment</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          © <span id="current-year">2026</span> fab U Salon. All rights reserved. Ultra-Luxury Haute Coiffure.
+        </div>
+        <div>
+          <button class="back-to-top-btn" id="back-to-top" aria-label="Back to top">↑</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
